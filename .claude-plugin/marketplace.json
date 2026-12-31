@@ -460,7 +460,7 @@
         "url": "https://github.com/adobe/skills.git",
         "path": "plugins/creative-cloud/adobe-for-creativity",
         "ref": "main",
-        "sha": "0f487c9b1b98d8e62dfc80ee4d28b29f5471261f"
+        "sha": "2f126a5e34d1d65caefd85ad17523bb6b776ebc2"
       },
       "homepage": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity"
     },
