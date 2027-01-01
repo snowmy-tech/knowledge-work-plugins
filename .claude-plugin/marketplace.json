@@ -1042,7 +1042,7 @@
         "url": "https://github.com/stackhawk/agent-skills.git",
         "path": "plugins/hawkscan",
         "ref": "main",
-        "sha": "66cac9baa5883a1007575faf1b22855a1124834a"
+        "sha": "8f1f37421ec062b0b94b64d4078612f0fcbdc2f0"
       },
       "homepage": "https://docs.stackhawk.com/ai-security/"
     },
