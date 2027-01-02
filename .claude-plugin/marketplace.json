@@ -1356,7 +1356,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/hostinger/claude-plugin.git",
-        "sha": "569880c60681a7068b3ca8ca84e2fe7ab6cfa7ff"
+        "sha": "01cca6920c2616b8fadec185aca850544bd01b4a"
       },
       "homepage": "https://www.hostinger.com"
     },
